@@ -30,7 +30,7 @@
 </tr>
 <tr>
 <td valign="top"><sub>Until 2022</sub></td>
-<td valign="top"><strong>Technical service and first web projects</strong><br />Shop manager at Zizoo / E-Commit. Repairs, networks and servers at Microcom, where I built my first websites.</td>
+<td valign="top"><strong>IT support and first websites</strong><br />Different tech jobs before I became a developer: fixing hardware, setting up networks and servers, and managing a shop.</td>
 </tr>
 </table>
 
